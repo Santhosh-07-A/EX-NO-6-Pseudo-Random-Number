@@ -1,4 +1,6 @@
 # EX-NO-6-Pseudo-Random-Number
+## Name: VINOLIA ALAINA. R
+## Reg no: 212224240184
 
 # AIM: 
 Implementation of Pseudorandom Number Generation Using Standard library
@@ -11,7 +13,39 @@ Pass the value for number of iterations and print the numbers.
 End the program.
 
 # PROGRAM:
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
+int main()
+{
+    int count, min, max;
+
+    printf("Enter the number of random numbers to generate: ");
+    scanf("%d", &count);
+
+    printf("Enter the minimum value: ");
+    scanf("%d", &min);
+
+    printf("Enter the maximum value: ");
+    scanf("%d", &max);
+
+    srand(time(NULL));
+
+    printf("Pseudorandom numbers:\n");
+
+    for (int i = 0; i < count; i++)
+    {
+        int random_number = (rand() % (max - min + 1)) + min;
+        printf("%d\n", random_number);
+    }
+
+    return 0;
+}
+```
 # OUTPUT:
+<img width="1162" height="643" alt="image" src="https://github.com/user-attachments/assets/95b8ffa1-6b5c-494d-a88c-800821dd8555" />
 
 # RESULT:
+ Thus, program excuted successfully.
