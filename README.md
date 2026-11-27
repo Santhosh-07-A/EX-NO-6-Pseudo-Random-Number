@@ -1,6 +1,6 @@
 # EX-NO-6-Pseudo-Random-Number
-## Name: VINOLIA ALAINA. R
-## Reg no: 212224240184
+## Name:  Santhosh A
+## Reg no: 212225040378
 
 # AIM: 
 Implementation of Pseudorandom Number Generation Using Standard library
